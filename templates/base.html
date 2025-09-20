@@ -1,0 +1,30 @@
+
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ BRAND_NAME }}</title>
+  <link rel="icon" href="{{ FAVICON }}">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body{background:#0b1220;color:#e5e7eb}
+    .card{background:#0f172a;border:1px solid #1f2937;border-radius:1rem;padding:1rem}
+    .btn-primary{background:#f97316;color:#0b1220;border-radius:0.75rem;padding:.75rem 1rem;font-weight:600;box-shadow:0 10px 20px rgba(249,115,22,.25)}
+    .btn-secondary{border:1px solid #334155;border-radius:.75rem;padding:.5rem .75rem;color:#e5e7eb}
+    .checkbox{width:1rem;height:1rem;border:1px solid #475569;border-radius:.25rem;background:#0b1220}
+  </style>
+</head>
+<body class="min-h-screen">
+<header class="max-w-7xl mx-auto py-6 px-4 flex items-center justify-between">
+  <div class="flex items-center gap-3">
+    <img src="{{ FAVICON }}" alt="logo" class="w-8 h-8 rounded">
+    <div class="font-bold text-xl">{{ BRAND_NAME }}</div>
+  </div>
+  <nav class="text-sm opacity-70"><a href="{{ TERMS_URL }}" class="hover:underline">Terms</a></nav>
+</header>
+<main class="max-w-7xl mx-auto px-4 pb-12">
+  {% block content %}{% endblock %}
+</main>
+</body>
+</html>

@@ -1,0 +1,492 @@
+{
+  "rte": [
+    {
+      "name": "Pre-cooked chicken breast strips",
+      "package": "12 oz",
+      "portion": "4 oz",
+      "macros": {
+        "P": 25,
+        "C": 1,
+        "F": 3,
+        "K": 140
+      },
+      "price": 6.99,
+      "aisle": "Deli",
+      "insta_query": "Pre-cooked chicken breast strips"
+    },
+    {
+      "name": "Deli turkey extra-lean",
+      "package": "6 oz",
+      "portion": "3 oz",
+      "macros": {
+        "P": 18,
+        "C": 2,
+        "F": 1,
+        "K": 100
+      },
+      "price": 3.29,
+      "aisle": "Deli",
+      "insta_query": "Deli turkey extra-lean"
+    },
+    {
+      "name": "Tuna packet (water)",
+      "package": "2.6 oz",
+      "portion": "1 packet",
+      "macros": {
+        "P": 18,
+        "C": 0,
+        "F": 1,
+        "K": 90
+      },
+      "price": 1.79,
+      "aisle": "Center Aisle",
+      "insta_query": "Tuna packet water"
+    },
+    {
+      "name": "Fairlife Core shake RTD",
+      "package": "11 oz",
+      "portion": "1 bottle",
+      "macros": {
+        "P": 26,
+        "C": 3,
+        "F": 2,
+        "K": 150
+      },
+      "price": 2.99,
+      "aisle": "Beverages",
+      "insta_query": "Fairlife Core shake RTD"
+    },
+    {
+      "name": "Skyr 0% plain 5oz",
+      "package": "5 oz",
+      "portion": "1 cup",
+      "macros": {
+        "P": 17,
+        "C": 6,
+        "F": 0,
+        "K": 110
+      },
+      "price": 1.49,
+      "aisle": "Dairy",
+      "insta_query": "Skyr 0% plain"
+    },
+    {
+      "name": "Greek yogurt 0% 32 oz",
+      "package": "32 oz",
+      "portion": "1 cup",
+      "macros": {
+        "P": 23,
+        "C": 9,
+        "F": 0,
+        "K": 140
+      },
+      "price": 5.99,
+      "aisle": "Dairy",
+      "insta_query": "Greek yogurt 0% 32 oz"
+    },
+    {
+      "name": "Cottage cheese 2% 5oz",
+      "package": "5 oz",
+      "portion": "5 oz",
+      "macros": {
+        "P": 15,
+        "C": 6,
+        "F": 3,
+        "K": 120
+      },
+      "price": 1.39,
+      "aisle": "Dairy",
+      "insta_query": "Cottage cheese 2% 5oz"
+    },
+    {
+      "name": "Egg whites 1/2 cup",
+      "package": "16 oz",
+      "portion": "1/2 cup",
+      "macros": {
+        "P": 11,
+        "C": 0,
+        "F": 0,
+        "K": 55
+      },
+      "price": 0.8,
+      "aisle": "Dairy",
+      "insta_query": "egg whites"
+    },
+    {
+      "name": "String cheese (light)",
+      "package": "1 stick",
+      "portion": "1 stick",
+      "macros": {
+        "P": 7,
+        "C": 1,
+        "F": 3,
+        "K": 80
+      },
+      "price": 0.6,
+      "aisle": "Dairy",
+      "insta_query": "light string cheese"
+    },
+    {
+      "name": "Microwavable jasmine rice cup",
+      "package": "1 cup",
+      "portion": "1 cup",
+      "macros": {
+        "P": 5,
+        "C": 45,
+        "F": 1,
+        "K": 210
+      },
+      "price": 1.59,
+      "aisle": "Center Aisle",
+      "insta_query": "Microwavable jasmine rice cup"
+    },
+    {
+      "name": "Brown rice microwavable cup",
+      "package": "1 cup",
+      "portion": "1 cup",
+      "macros": {
+        "P": 5,
+        "C": 46,
+        "F": 2,
+        "K": 220
+      },
+      "price": 1.59,
+      "aisle": "Center Aisle",
+      "insta_query": "Brown rice microwave cup"
+    },
+    {
+      "name": "High-fiber wraps (8 in)",
+      "package": "1 wrap",
+      "portion": "1 wrap",
+      "macros": {
+        "P": 9,
+        "C": 18,
+        "F": 3,
+        "K": 140
+      },
+      "price": 0.99,
+      "aisle": "Bakery",
+      "insta_query": "High fiber wrap 8 inch"
+    },
+    {
+      "name": "Oats (quick) 40g",
+      "package": "40 g",
+      "portion": "40 g",
+      "macros": {
+        "P": 5,
+        "C": 27,
+        "F": 3,
+        "K": 150
+      },
+      "price": 0.35,
+      "aisle": "Center Aisle",
+      "insta_query": "quick oats 40g"
+    },
+    {
+      "name": "Rice cakes (2)",
+      "package": "2 cakes",
+      "portion": "2 cakes",
+      "macros": {
+        "P": 2,
+        "C": 14,
+        "F": 0,
+        "K": 70
+      },
+      "price": 0.3,
+      "aisle": "Center Aisle",
+      "insta_query": "rice cakes"
+    },
+    {
+      "name": "Protein oatmeal cup",
+      "package": "1 cup",
+      "portion": "1 cup",
+      "macros": {
+        "P": 20,
+        "C": 35,
+        "F": 6,
+        "K": 300
+      },
+      "price": 2.49,
+      "aisle": "Center Aisle",
+      "insta_query": "Protein oatmeal cup"
+    },
+    {
+      "name": "Protein granola 1/2 cup",
+      "package": "1/2 cup",
+      "portion": "1/2 cup",
+      "macros": {
+        "P": 14,
+        "C": 28,
+        "F": 5,
+        "K": 250
+      },
+      "price": 1.4,
+      "aisle": "Center Aisle",
+      "insta_query": "protein granola"
+    },
+    {
+      "name": "Almonds 1 oz pack",
+      "package": "1 oz",
+      "portion": "1 pack",
+      "macros": {
+        "P": 6,
+        "C": 5,
+        "F": 14,
+        "K": 160
+      },
+      "price": 0.99,
+      "aisle": "Center Aisle",
+      "insta_query": "Almonds 1 oz pack"
+    },
+    {
+      "name": "Peanut butter 1 tbsp",
+      "package": "1 tbsp",
+      "portion": "1 tbsp",
+      "macros": {
+        "P": 4,
+        "C": 3,
+        "F": 8,
+        "K": 95
+      },
+      "price": 0.2,
+      "aisle": "Center Aisle",
+      "insta_query": "peanut butter 1 tbsp"
+    },
+    {
+      "name": "Olive oil 1 tbsp",
+      "package": "1 tbsp",
+      "portion": "1 tbsp",
+      "macros": {
+        "P": 0,
+        "C": 0,
+        "F": 14,
+        "K": 120
+      },
+      "price": 0.25,
+      "aisle": "Center Aisle",
+      "insta_query": "olive oil 1 tbsp"
+    },
+    {
+      "name": "Avocado half",
+      "package": "1/2 avocado",
+      "portion": "1/2",
+      "macros": {
+        "P": 1,
+        "C": 6,
+        "F": 12,
+        "K": 120
+      },
+      "price": 0.75,
+      "aisle": "Produce",
+      "insta_query": "avocado"
+    },
+    {
+      "name": "Cauliflower rice (steam bag)",
+      "package": "10 oz",
+      "portion": "1 cup",
+      "macros": {
+        "P": 3,
+        "C": 5,
+        "F": 0,
+        "K": 40
+      },
+      "price": 2.29,
+      "aisle": "Frozen",
+      "insta_query": "Cauliflower rice steam bag"
+    },
+    {
+      "name": "Steam-in-bag broccoli",
+      "package": "12 oz",
+      "portion": "1 cup",
+      "macros": {
+        "P": 3,
+        "C": 6,
+        "F": 0,
+        "K": 35
+      },
+      "price": 1.59,
+      "aisle": "Frozen",
+      "insta_query": "steam in bag broccoli"
+    },
+    {
+      "name": "Banana",
+      "package": "1 banana",
+      "portion": "1",
+      "macros": {
+        "P": 1,
+        "C": 27,
+        "F": 0,
+        "K": 105
+      },
+      "price": 0.25,
+      "aisle": "Produce",
+      "insta_query": "banana"
+    },
+    {
+      "name": "Black beans (canned) 1/2 cup",
+      "package": "1/2 cup",
+      "portion": "1/2 cup",
+      "macros": {
+        "P": 8,
+        "C": 21,
+        "F": 0,
+        "K": 120
+      },
+      "price": 0.55,
+      "aisle": "Center Aisle",
+      "insta_query": "canned black beans"
+    },
+    {
+      "name": "Chickpeas (canned) 1/2 cup",
+      "package": "1/2 cup",
+      "portion": "1/2 cup",
+      "macros": {
+        "P": 7,
+        "C": 22,
+        "F": 2,
+        "K": 130
+      },
+      "price": 0.55,
+      "aisle": "Center Aisle",
+      "insta_query": "canned chickpeas"
+    },
+    {
+      "name": "Ahi tuna steaks (frozen)",
+      "package": "6 oz",
+      "portion": "6 oz",
+      "macros": {
+        "P": 38,
+        "C": 0,
+        "F": 2,
+        "K": 180
+      },
+      "price": 6.99,
+      "aisle": "Frozen",
+      "insta_query": "Ahi tuna steaks frozen"
+    },
+    {
+      "name": "Sardines in water (1 tin)",
+      "package": "1 tin",
+      "portion": "1 tin",
+      "macros": {
+        "P": 23,
+        "C": 0,
+        "F": 10,
+        "K": 190
+      },
+      "price": 1.89,
+      "aisle": "Center Aisle",
+      "insta_query": "sardines in water"
+    }
+  ],
+  "recipes": [
+    {
+      "title": "Greek Chicken Bowls",
+      "ingredients": [
+        "chicken breast",
+        "rice",
+        "greens"
+      ],
+      "steps": [
+        "Prep",
+        "Cook",
+        "Finish"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "servings": 1,
+      "macros": {
+        "K": 780,
+        "P": 38,
+        "C": 82,
+        "F": 16
+      },
+      "price_per_serv": 5.2,
+      "aisles": [
+        "Deli"
+      ]
+    },
+    {
+      "title": "Turkey Taco Skillet",
+      "ingredients": [
+        "ground turkey",
+        "beans",
+        "seasoning"
+      ],
+      "steps": [
+        "Prep",
+        "Cook",
+        "Finish"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "servings": 1,
+      "macros": {
+        "K": 850,
+        "P": 77,
+        "C": 89,
+        "F": 22
+      },
+      "price_per_serv": 5.8,
+      "aisles": [
+        "Meat/Seafood"
+      ]
+    },
+    {
+      "title": "Salmon + Veggie Sheet Pan",
+      "ingredients": [
+        "salmon",
+        "green beans",
+        "olive oil"
+      ],
+      "steps": [
+        "Prep",
+        "Cook",
+        "Finish"
+      ],
+      "gear": [
+        "oven"
+      ],
+      "servings": 1,
+      "macros": {
+        "K": 610,
+        "P": 44,
+        "C": 50,
+        "F": 19
+      },
+      "price_per_serv": 5.5,
+      "aisles": [
+        "Meat/Seafood"
+      ]
+    },
+    {
+      "title": "Protein pasta (chickpea)",
+      "ingredients": [
+        "chickpea pasta",
+        "tomato",
+        "spices"
+      ],
+      "steps": [
+        "Prep",
+        "Cook",
+        "Finish"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "servings": 1,
+      "macros": {
+        "K": 600,
+        "P": 40,
+        "C": 70,
+        "F": 8
+      },
+      "price_per_serv": 2.8,
+      "aisles": [
+        "Center Aisle"
+      ]
+    }
+  ]
+}
